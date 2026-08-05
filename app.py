@@ -80,7 +80,7 @@ rec.onresult=e=>send(e.results[0][0].transcript);
 rec.onerror=e=>s.innerText=e.error;
 rec.start();
 }
-<\/script>
+<\script>
 </body>
 </html>
 """
