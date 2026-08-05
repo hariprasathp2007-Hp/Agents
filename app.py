@@ -1,4 +1,4 @@
-import os, re, urllib.prase, urllib.request
+import os, re, urllib.parse, urllib.request
 from flask import Flask, request, jsonify, render-template_string, abort
 
 app = Flask(_name_)
